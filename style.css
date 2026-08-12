@@ -1,0 +1,357 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111;
+    color: white;
+}
+
+
+/* Navigation */
+
+header {
+    height: 80px;
+    background: #080808;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 0 6%;
+}
+
+.logo img {
+    width: 75px;
+    height: auto;
+    display: block;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #e00000;
+}
+
+
+/* Hero */
+
+.hero {
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.8)),
+        url("background.jpeg");
+
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-logo {
+    width: 180px;
+    height: auto;
+    margin-bottom: 20px;
+
+    filter: drop-shadow(0 10px 20px rgba(0, 0, 0, 0.6));
+}
+
+.established {
+    font-size: 18px;
+    letter-spacing: 6px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 80px;
+    letter-spacing: 5px;
+    margin-bottom: 10px;
+}
+
+.tagline {
+    font-size: 20px;
+    letter-spacing: 8px;
+    margin-bottom: 35px;
+}
+
+button {
+    padding: 15px 30px;
+
+    background: #d90000;
+    color: white;
+
+    border: none;
+
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff0000;
+}
+
+
+/* Sections */
+
+.section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 32px;
+    margin-bottom: 40px;
+}
+
+
+/* Latest Result */
+
+.match-card {
+    max-width: 600px;
+    margin: auto;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    background: #1c1c1c;
+
+    padding: 40px;
+}
+
+.match-card strong {
+    font-size: 60px;
+}
+
+.versus {
+    font-size: 30px;
+}
+
+.match-status {
+    margin-top: 20px;
+    color: #aaa;
+}
+
+
+/* Next Match */
+
+.next-match {
+    max-width: 700px;
+    margin: auto;
+
+    background: #1c1c1c;
+
+    padding: 50px;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.next-match span {
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.next-match p {
+    width: 100%;
+    margin-top: 20px;
+    color: #aaa;
+}
+
+
+/* News */
+
+.news-container {
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+
+    max-width: 1100px;
+    margin: auto;
+}
+
+.news-card {
+    background: #1c1c1c;
+
+    width: 32%;
+
+    text-align: left;
+}
+
+.news-image {
+    height: 180px;
+    background: #333;
+}
+
+.news-card h3 {
+    padding: 20px 20px 10px;
+}
+
+.news-card p {
+    padding: 0 20px 25px;
+    color: #aaa;
+}
+
+
+/* Footer */
+
+footer {
+    background: #080808;
+
+    text-align: center;
+
+    padding: 60px 20px;
+}
+
+footer h2 {
+    margin-bottom: 10px;
+}
+
+footer p {
+    color: #888;
+    margin-top: 10px;
+}
+
+
+/* Mobile */
+
+@media (max-width: 768px) {
+
+    header {
+        height: auto;
+        padding: 20px;
+
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .tagline {
+        font-size: 14px;
+        letter-spacing: 4px;
+    }
+
+    .news-container {
+        flex-direction: column;
+    }
+
+    .news-card {
+        width: 100%;
+    }
+
+}
+main {
+    text-align: center;
+}
+
+.hero {
+    min-height: 600px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.8)),
+        url("background.jpeg");
+
+    background-size: cover;
+    background-position: center;
+}
+body {
+    background:
+        linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.8)),
+        url("background.jpeg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+main h2 {
+    font-size: 120px;
+}
+.team-members p {
+    font-size: 28px;
+}
+.team-logo {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.team-logo img {
+    width: 150px;
+    height: auto;
+}
+header h1 {
+    text-align: center;
+    font-size: 45px;
+}
+header {
+    width: 100%;
+    box-sizing: border-box;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+header h1,
+header p {
+    width: 100%;
+    text-align: center;
+    margin-left: 0;
+    margin-right: 0;
+}
+nav a {
+    font-size: 20px;
+}
+.contact-section {
+    margin-bottom: 35px;
+}
+
+.contact-section p {
+    margin: 5px 0;
+}
+nav {
+    display: flex;
+    justify-content: center;
+}
+
+nav a {
+    text-align: center;
+}
+nav a {
+    font-size: 20px;
